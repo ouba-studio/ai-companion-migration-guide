@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ouba-studio.github.io/ai-companion-migration-guide/sitemap.xml

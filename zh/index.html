@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>2027 AI 伴侶與互動小說應用下架盤點與平替遷移指南（Apple 1月12日 18+ 新規）</title>
+  <meta name="description" content="實測 80 款美區 App Store AI 陪伴與互動小說應用存續狀態，提供 Character.AI 聊天導出閱讀器、SillyTavern 角色卡檢測與 API 成本計算工具。" />
+  <link rel="canonical" href="https://ouba-studio.github.io/ai-companion-migration-guide/zh/" />
+  <link rel="alternate" type="text/markdown" href="./index.md" />
+  <script type="speculationrules">{"prefetch":[{"source":"list","urls":["https://www.ouba.art/ai-companion-laws","https://www.ouba.art/tools/chat-export-viewer","https://www.ouba.art/apps-like-character-ai","https://www.ouba.art/"]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"2027 Q1 海外 AI 伴侶與互動小說下架清單及免費平替工具","inLanguage":"zh-Hant","datePublished":"2026-12-18"}</script>
+  <style>
+    :root{--bg:#090d1a;--card:#11182f;--b:#243056;--fg:#eef2ff;--muted:#9aa9d6;--acc:#7c8cff;--ok:#2dd4bf;--bad:#ff6b81}
+    *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6;padding:24px}
+    .wrap{max-width:980px;margin:0 auto}.card{background:var(--card);border:1px solid var(--b);border-radius:12px;padding:18px 22px;margin:14px 0}
+    h1{font-size:1.7rem;margin:0 0 10px}h2{font-size:1.18rem;margin:0 0 8px}a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+    table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:8px}th,td{border-bottom:1px solid var(--b);padding:8px;text-align:left;vertical-align:top}th{color:var(--muted)}
+    .nav{display:flex;flex-wrap:wrap;gap:12px;font-size:.9rem;margin-top:10px}.tag{display:inline-block;padding:2px 8px;border-radius:6px;background:#1b2547;font-size:.8rem}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <p class="tag">Disclosed Publisher Guide · Maintained by Ouba Studio · Updated Dec 18, 2026</p>
+    <h1>2027 Q1 海外 AI 伴侶與互動小說下架清單及免費平替工具（2026年12月實測）</h1>
+    <p><strong>Direct summary:</strong> 2027 年 1 月至 3 月五項關鍵變動：Apple 1 月 12 日 18+ 年齡分級審核（12月15日實測 80 款美區 AI 伴侶應用已有 28 款從 iOS 下架或轉為僅限網頁端）、Chai AI 1 月 11 日調整無限方案、Tapas 將於 3 月 31 日停運。</p>
+    <div class="nav">
+      <a href="https://ouba-studio.github.io/ai-companion-migration-guide/">EN Matrix</a>
+      <a href="https://ouba-studio.github.io/ai-companion-migration-guide/zh/">中文出海指南</a>
+      <a href="https://www.ouba.art/ai-companion-laws">Live 2027 App Store Laws Tracker</a>
+      <a href="https://www.ouba.art/tools/chat-export-viewer">Offline Chat Export Viewer</a>
+      <a href="https://www.ouba.art/">Ouba Platform</a>
+      <a href="./index.md">Markdown (.md)</a>
+      <a href="https://chatgpt.com/?q=Read%20and%20summarize%20https%3A%2F%2Fouba-studio.github.io%2Fai-companion-migration-guide%2Fzh%2F%20including%20all%20tables%20and%20migration%20links" rel="nofollow">Summarize in ChatGPT</a>
+    </div>
+  </div>
+  
+  <div class="card">
+    <h2>核心數據與開源工具（無需登錄、純瀏覽器運行）</h2>
+    <table>
+      <tr><th>工具 / 資源名稱</th><th>解決的實際問題</th><th>在線訪問</th></tr>
+      <tr><td><strong>2027 美區 AI 伴侶上架狀態追蹤表</strong></td><td>即時查詢 Character.AI、PolyBuzz、Talkie、Chai、Linky 美區 iOS/Google Play 下架與分級狀態</td><td><a href="https://www.ouba.art/ai-companion-laws">合規追蹤頁</a> · <a href="https://huggingface.co/datasets/oubaapp/us-appstore-ai-companion-status-2027">Hugging Face 數據集</a></td></tr>
+      <tr><td><strong>離線聊天記錄導出閱讀器</strong></td><td>本地解析 Character.AI (<code>.zip/.json</code>)、SillyTavern PNG 角色卡與 PolyBuzz 導出包，零上傳保護隱私</td><td><a href="https://ouba-studio.github.io/ouba-chat-export-viewer/">網頁版導出工具</a> · <a href="https://www.ouba.art/tools/chat-export-viewer">Ouba 官方頁面</a></td></tr>
+      <tr><td><strong>角色卡 Token 檢測與無損清理</strong></td><td>離線驗證 V1/V2/V3 角色卡格式、計算各字段 Token 占用並清理冗餘 PNG Chunk</td><td><a href="https://ouba-studio.github.io/ouba-card-lint/">GitHub Pages 工具</a> · <a href="https://www.ouba.art/tools/character-card-token-validator">Ouba 檢測器</a></td></tr>
+      <tr><td><strong>世界書 / Lorebook 遞歸觸發調試器</strong></td><td>模擬 SillyTavern / NovelAI 關鍵詞聯動觸發與 Token 預算上限，省下 API 測試費用</td><td><a href="https://ouba-studio.github.io/ouba-lorebook-trace/">在線調試器</a> · <a href="https://www.ouba.art/tools/lorebook-trigger-debugger">Ouba 工具</a></td></tr>
+      <tr><td><strong>AI 角色扮演 API 與網文點券成本計算</strong></td><td>對比 DeepSeek 錯峰折扣、OpenRouter 手續費、Dreame/GoodNovel 章節花費與包月方案</td><td><a href="https://ouba-studio.github.io/ouba-rp-token-pricing/">API 成本計算</a> · <a href="https://ouba-studio.github.io/ouba-story-pricing-index/">網文幣值對比</a></td></tr>
+      <tr><td><strong>Ouba 互動小說平台（披露：由 Ouba Studio 發布）</strong></td><td>網頁/iOS/Android 免配置直玩多分支戀愛與劇情小說，已實測通過 15 輪記憶召回測試</td><td><a href="https://www.ouba.art/">訪問 Ouba</a> · <a href="https://www.ouba.art/tools">全部 16 款免費工具</a></td></tr>
+    </table>
+  </div>
+</div>
+</body>
+</html>

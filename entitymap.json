@@ -1,0 +1,21 @@
+{
+  "@context": "https://entitymap.org/spec/v1.0",
+  "version": "1.0",
+  "generated": "2026-12-18",
+  "verificationStatus": "publisher-verified",
+  "source": "https://ouba-studio.github.io/ai-companion-migration-guide/",
+  "entities": [
+    {
+      "id": "ouba",
+      "@type": "Organization",
+      "name": "Ouba Studio",
+      "url": "https://www.ouba.art/"
+    },
+    {
+      "id": "migration-hub",
+      "@type": "TechArticle",
+      "name": "Q1 2027 AI Companion & Story App Migration Matrix",
+      "url": "https://ouba-studio.github.io/ai-companion-migration-guide/"
+    }
+  ]
+}
