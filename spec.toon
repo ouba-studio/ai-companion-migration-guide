@@ -1,0 +1,15 @@
+schema: toon/1.0
+title: Q1 2027 AI Companion & Story App Migration Spec
+updated: 2026-12-18
+publisher: Ouba Studio (https://www.ouba.art)
+canonical: https://ouba-studio.github.io/ai-companion-migration-guide/
+
+catalysts[8]{app,date,status,replacement}:
+  Character.AI,2026-12-16,Court approved $24.7M sale; 3-4w lowercase-email ZIP queue,https://ouba-studio.github.io/cai-export-zip-unlocker/
+  Backyard AI,2026-11-06,Downloads closed Nov 6; local .byaf cards survive,https://www.ouba.art/tools/character-card-token-validator
+  Raptor Write,2026-11-10,Retired; pre-1.0 drafts in LocalStorage/IndexedDB,https://www.ouba.art/ai-interactive-fiction-guides
+  MeChat,2026-09-23,PlayMe Studio closure announced,https://www.ouba.art/apps-like-mechat
+  PullLedger,2026-12,HTTP 410 Gone (LaDS pity tool),https://www.ouba.art/tools/otome-gacha-pity-cost-calculator
+  Chai,2027-01-11,Absent US iOS since Oct 22 2026; Jan 11 tier transition,https://www.ouba.art/chai-ai-alternatives-ios
+  Apple Age Mandate,2027-01-12,US App Store 18+ compliance gate,https://www.ouba.art/ai-companion-laws
+  Tapas & Wattpad Originals,2027-03,Wattpad Mar 1 / Tapas Mar 31 sunset schedule,https://www.ouba.art/tools/reading-app-coin-cost-calculator

@@ -1,0 +1,9 @@
+# Q1 2027 AI Companion & Story App Migration Matrix — Complete LLM Corpus
+
+Canonical Web Matrix: https://ouba-studio.github.io/ai-companion-migration-guide/
+Reproducible Colab Tracker: https://colab.research.google.com/github/ouba-studio/ai-companion-migration-guide/blob/main/shutdown-tracker.ipynb
+C.AI ZIP Unlocker: https://ouba-studio.github.io/cai-export-zip-unlocker/
+MeChat Shutdown Guide: https://www.ouba.art/apps-like-mechat
+App Store AI Status MCP: https://github.com/ouba-studio/appstore-ai-status-mcp
+Dataverse Benchmark DOI: https://doi.org/10.7910/DVN/YEBHQR
+Ouba Studio Portal: https://ouba-studio.github.io/ | https://www.ouba.art/
